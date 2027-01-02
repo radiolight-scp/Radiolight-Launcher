@@ -16,7 +16,7 @@
 
 </div>
 
-LAUNCHER GRATUITO PARA **SCP: SECRET LABORATORY**, HECHO POR LA COMUNIDAD DE RADIOLIGHT. ENTRA DIRECTO AL SERVER, MIRA TU PARTIDA EN VIVO Y TEN LA GUÍA DEL JUEGO A MANO.
+LAUNCHER GRATUITO PARA **SCP: SECRET LABORATORY**, HECHO PARA LA COMUNIDAD DE RADIOLIGHT. ENTRA DIRECTO AL SERVER, MIRA TU PARTIDA EN VIVO Y TEN LA GUÍA DEL JUEGO A MANO.
 
 <br>
 
@@ -160,7 +160,7 @@ DESDE CONFIGURACIÓN DE WINDOWS > APLICACIONES. TE PREGUNTA SI QUIERES CONSERVAR
 | <a href="https://github.com/radiolight-scp"><img src="imagenes/logo.png" width="100" alt="RADIOLIGHT"></a> | <a href="https://github.com/SystemOz"><img src="https://github.com/SystemOz.png?size=200" width="100" alt="iLxnOz"></a> |
 | :---: | :---: |
 | **[RADIOLIGHT](https://github.com/radiolight-scp)** | **[iLxnOz](https://github.com/SystemOz)** |
-| PROYECTO, SERVER Y COMUNIDAD | COLABORACIÓN EN LA CREACIÓN DEL LAUNCHER |
+| SERVER Y COMUNIDAD |  CREADOR ORIGINAL DEL LAUNCHER |
 
 </div>
 
